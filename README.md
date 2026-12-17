@@ -112,4 +112,4 @@ Python, pandas, NumPy, scikit-learn, Plotly, Streamlit.
 
 ## Author
 
-[Your Name] · [LinkedIn profile link]
+[Kuljeet Gandhi]
